@@ -1,0 +1,166 @@
+@import url("https://fonts.googleapis.com/css2?family=WDXL+Lubrifont+SC&display=swap");
+
+.div1 {
+  grid-area: 1 / 1 / 2 / 2;
+}
+.div2 {
+  grid-area: 1 / 2 / 2 / 3;
+}
+.div3 {
+  grid-area: 1 / 3 / 2 / 4;
+}
+.div4 {
+  grid-area: 1 / 4 / 2 / 5;
+}
+.div5 {
+  grid-area: 2 / 1 / 3 / 2;
+}
+.div6 {
+  grid-area: 2 / 2 / 3 / 3;
+}
+.div7 {
+  grid-area: 2 / 3 / 3 / 4;
+}
+.div8 {
+  grid-area: 2 / 4 / 3 / 5;
+}
+.div9 {
+  grid-area: 3 / 1 / 4 / 2;
+}
+.div10 {
+  grid-area: 3 / 2 / 4 / 3;
+}
+.div11 {
+  grid-area: 3 / 3 / 4 / 4;
+}
+.div12 {
+  grid-area: 3 / 4 / 4 / 5;
+}
+.div13 {
+  grid-area: 4 / 1 / 5 / 2;
+}
+.div14 {
+  grid-area: 4 / 2 / 5 / 3;
+}
+.div15 {
+  grid-area: 4 / 3 / 5 / 4;
+}
+.div16 {
+  grid-area: 4 / 4 / 5 / 5;
+}
+.div17 {
+  grid-area: 5 / 1 / 6 / 2;
+}
+.div18 {
+  grid-area: 5 / 2 / 6 / 3;
+}
+.div19 {
+  grid-area: 5 / 3 / 6 / 4;
+}
+.div20 {
+  grid-area: 5 / 4 / 6 / 5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "WDXL Lubrifont SC", sans-serif;
+}
+body {
+  background-color: #330033;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400' viewBox='0 0 800 800'%3E%3Cg fill='none' stroke='%23404' stroke-width='1'%3E%3Cpath d='M769 229L1037 260.9M927 880L731 737 520 660 309 538 40 599 295 764 126.5 879.5 40 599-197 493 102 382-31 229 126.5 79.5-69-63'/%3E%3Cpath d='M-31 229L237 261 390 382 603 493 308.5 537.5 101.5 381.5M370 905L295 764'/%3E%3Cpath d='M520 660L578 842 731 737 840 599 603 493 520 660 295 764 309 538 390 382 539 269 769 229 577.5 41.5 370 105 295 -36 126.5 79.5 237 261 102 382 40 599 -69 737 127 880'/%3E%3Cpath d='M520-140L578.5 42.5 731-63M603 493L539 269 237 261 370 105M902 382L539 269M390 382L102 382'/%3E%3Cpath d='M-222 42L126.5 79.5 370 105 539 269 577.5 41.5 927 80 769 229 902 382 603 493 731 737M295-36L577.5 41.5M578 842L295 764M40-201L127 80M102 382L-261 269'/%3E%3C/g%3E%3Cg fill='%23505'%3E%3Ccircle cx='769' cy='229' r='5'/%3E%3Ccircle cx='539' cy='269' r='5'/%3E%3Ccircle cx='603' cy='493' r='5'/%3E%3Ccircle cx='731' cy='737' r='5'/%3E%3Ccircle cx='520' cy='660' r='5'/%3E%3Ccircle cx='309' cy='538' r='5'/%3E%3Ccircle cx='295' cy='764' r='5'/%3E%3Ccircle cx='40' cy='599' r='5'/%3E%3Ccircle cx='102' cy='382' r='5'/%3E%3Ccircle cx='127' cy='80' r='5'/%3E%3Ccircle cx='370' cy='105' r='5'/%3E%3Ccircle cx='578' cy='42' r='5'/%3E%3Ccircle cx='237' cy='261' r='5'/%3E%3Ccircle cx='390' cy='382' r='5'/%3E%3C/g%3E%3C/svg%3E");
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+}
+main {
+  width: 24rem;
+  height: 43rem;
+  border: rgb(179, 179, 179) solid 0.3rem;
+  background-image: linear-gradient(
+    to bottom,
+    #595959,
+    #535353,
+    #4d4d4d,
+    #474747,
+    #414141
+  );
+  border-radius: 3rem;
+  padding-inline: 1.5rem;
+  padding-block: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(5, 1fr);
+  grid-column-gap: 0px;
+  grid-row-gap: 0px;
+
+  height: 100%;
+  text-align: center;
+}
+
+input[type="text"] {
+  width: calc(100%-0.7rem);
+  height: 9rem;
+  border-radius: 1rem;
+  padding: 0.7rem;
+  font-size: 2.5rem;
+  background-image: linear-gradient(
+    to right bottom,
+    #e3e3e3,
+    #e6e6e6,
+    #e9e9e9,
+    #ededed,
+    #f0f0f0
+  );
+}
+.buttons div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: rgb(117, 115, 115) solid 0.3rem;
+  border-radius: 0.9rem;
+  background-image: linear-gradient(
+    to right bottom,
+    #acacac,
+    #b8b8b8,
+    #c4c4c4,
+    #d0d0d0,
+    #dcdcdc
+  );
+  font-size: 2rem;
+  transition: 0.1s ease-in-out;
+  cursor: pointer;
+}
+.buttons div:hover {
+  background-image: linear-gradient(
+    to right bottom,
+    #ebebeb,
+    #e7e7e7,
+    #e3e3e3,
+    #e0e0e0,
+    #dcdcdc
+  );
+  cursor: pointer;
+}
+.buttons div:active {
+  background-color: rgb(141, 141, 141);
+  cursor: pointer;
+}
+
+@media (max-width: 968px){
+    * {
+        font-size: 14px;
+    }
+}
+@media (max-width: 480px){
+    main {
+        width: 80dvw;
+    }
+}
